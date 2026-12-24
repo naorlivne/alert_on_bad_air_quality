@@ -10,7 +10,7 @@ dpath==2.2.0
 frozenlist==1.8.0
 idna==3.22
 multidict==7.3.0
-parse-it==2025.9.14.13.29
+parse-it==2026.12.24.14.59
 propcache==0.5.4
 pyhcl==0.4.5
 pyTelegramBotAPI==4.38.0
