@@ -31,3 +31,18 @@ jobs:
           coverage run -m unittest
         env:
           AQICN_API_KEY: ${{ secrets.AQICN_API_KEY }}
+      - name: Enforce full coverage
+        run: |
+          coverage report
+
+  image_job:
+
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build image
+        run: docker build -t ci-image .
+      - name: Run the tests inside the image
+        run: docker run --rm -e AQICN_API_KEY --entrypoint python ci-image -m unittest
+        env:
+          AQICN_API_KEY: ${{ secrets.AQICN_API_KEY }}

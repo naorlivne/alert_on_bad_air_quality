@@ -1,0 +1,9 @@
+[run]
+branch = True
+source =
+    alert_on_bad_air
+    alert_on_bad_air_quality
+
+[report]
+show_missing = True
+fail_under = 100
